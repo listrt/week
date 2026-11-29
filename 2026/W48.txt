@@ -1,0 +1,3 @@
+之前，我想做一个智能终端，它能通过调用DeepSeek API回答问题。
+现在，我做出来了，但是要依赖电脑上的特定的exe程序，否则回答不了。
+我还做了一个文件，对外暴露DeepSeekAPI(apiKey,question)函数。
